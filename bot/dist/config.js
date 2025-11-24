@@ -3,7 +3,7 @@ Object.defineProperty(exports, "__esModule", { value: true });
 const fs_1 = require("fs");
 const path_1 = require("path");
 const config = {
-    token: 'MTQ0MDczMTc4NzkwNjI1Mjg4Mw.GRoHiE.K-KmMVpGY5mgalZofw3xB00y8lwxIpO_zqySA4', // token
+    token: 'your_token', // token
     clientId: '1440731787906252883', // bot id
     mongoUri: 'mongodb+srv://codex-us2:codex-us2@codex-us2.62zm1.mongodb.net/?retryWrites=true&w=majority&appName=codex-us2', // mongodb url
     ownerid: '870179991462236170', // owner id
